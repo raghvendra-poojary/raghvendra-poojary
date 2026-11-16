@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/raghvendra-poojary"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/raghvendra-poojaryy"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn" /></a>
   <a href="https://github.com/raghvendra-poojary?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-Explore_Projects-0F766E?style=for-the-badge" alt="Explore projects" /></a>
 </p>
 
