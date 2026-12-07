@@ -59,6 +59,7 @@ A portfolio case study connecting business requirements, SQL Server validation, 
 
 | Project | Focus | Tools |
 | :--- | :--- | :--- |
+| **[Telecom Customer Churn & Retention Analysis](telecom-customer-churn-retention/README.md)** | Churn analysis and retention prioritization across 6,418 customer records | SQL Server · Power BI · Python |
 | **[Sales & Customer Analysis](https://github.com/raghvendra-poojary/sql-eda-project)** | Revenue contribution, product rankings, customer segmentation, and performance comparisons | MySQL · CTEs · Window functions |
 | **[Online Bookshelf](https://github.com/raghvendra-poojary/online-bookshelf)** | MERN application with Stripe payments; additional software-development experience | MongoDB · Express · React · Node.js |
 
