@@ -55,20 +55,20 @@ A portfolio case study connecting business requirements, SQL Server validation, 
 
 **[Explore the case study →](https://github.com/raghvendra-poojary/Finance-Analytics-Transaction-Risk-Monitoring)**
 
-### [Telecom Customer Churn & Retention Analysis](https://github.com/raghvendra-poojary/raghvendra-poojary/tree/main/telecom-customer-churn-retention)
+### [Telecom Customer Churn & Retention Analysis](https://github.com/raghvendra-poojary/Telecom-Customer-Churn-Retention-Analysis)
 
 **Which customers are leaving, and how can a telecom retention team prioritize outreach?**
 
 A portfolio case study connecting SQL Server ETL, Power BI churn reporting, Python model evaluation, and a proposed retention pilot.
 
-[![Telecom churn preview with customer counts, cancellation concentration and holdout performance](telecom-customer-churn-retention/Assets/dashboard_overview.webp)](https://github.com/raghvendra-poojary/raghvendra-poojary/tree/main/telecom-customer-churn-retention)
+[![Telecom churn preview with customer counts, cancellation concentration and holdout performance](https://raw.githubusercontent.com/raghvendra-poojary/Telecom-Customer-Churn-Retention-Analysis/main/Assets/dashboard_overview.webp)](https://github.com/raghvendra-poojary/Telecom-Customer-Churn-Retention-Analysis)
 
 | Analysis scope | Churn concentration | Outreach evaluation |
 | :--- | :--- | :--- |
 | **6,418** customer records | **88.28%** of cancellations came from month-to-month customers | **81.6%** recall on a historical holdout |
 | **1,732** recorded cancellations | **26.99%** snapshot churn rate | **38.3%** of holdout records flagged |
 
-**[Explore the case study →](https://github.com/raghvendra-poojary/raghvendra-poojary/tree/main/telecom-customer-churn-retention)**
+**[Explore the case study →](https://github.com/raghvendra-poojary/Telecom-Customer-Churn-Retention-Analysis)**
 
 ## More projects
 
