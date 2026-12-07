@@ -34,7 +34,7 @@ As an aspiring Data Analyst pursuing data science, I’m also exploring how gene
 | Joins, CTEs, window functions | Exploratory and statistical analysis | Power BI and Excel dashboards |
 | Data-quality checks and KPI reconciliation | Customer segmentation and performance trends | Business requirements and recommendations |
 
-## Featured case study
+## Featured case studies
 
 ### [Finance Analytics & Transaction Risk Monitoring](https://github.com/raghvendra-poojary/Finance-Analytics-Transaction-Risk-Monitoring)
 
@@ -55,11 +55,25 @@ A portfolio case study connecting business requirements, SQL Server validation, 
 
 **[Explore the case study →](https://github.com/raghvendra-poojary/Finance-Analytics-Transaction-Risk-Monitoring)**
 
+### [Telecom Customer Churn & Retention Analysis](https://github.com/raghvendra-poojary/raghvendra-poojary/tree/main/telecom-customer-churn-retention)
+
+**Which customers are leaving, and how can a telecom retention team prioritize outreach?**
+
+A portfolio case study connecting SQL Server ETL, Power BI churn reporting, Python model evaluation, and a proposed retention pilot.
+
+[![Telecom churn preview with customer counts, cancellation concentration and holdout performance](telecom-customer-churn-retention/assets/churn-overview.svg)](https://github.com/raghvendra-poojary/raghvendra-poojary/tree/main/telecom-customer-churn-retention)
+
+| Analysis scope | Churn concentration | Outreach evaluation |
+| :--- | :--- | :--- |
+| **6,418** customer records | **88.28%** of cancellations came from month-to-month customers | **81.6%** recall on a historical holdout |
+| **1,732** recorded cancellations | **26.99%** snapshot churn rate | **38.3%** of holdout records flagged |
+
+**[Explore the case study →](https://github.com/raghvendra-poojary/raghvendra-poojary/tree/main/telecom-customer-churn-retention)**
+
 ## More projects
 
 | Project | Focus | Tools |
 | :--- | :--- | :--- |
-| **[Telecom Customer Churn & Retention Analysis](telecom-customer-churn-retention/README.md)** | Churn analysis and retention prioritization across 6,418 customer records | SQL Server · Power BI · Python |
 | **[Sales & Customer Analysis](https://github.com/raghvendra-poojary/sql-eda-project)** | Revenue contribution, product rankings, customer segmentation, and performance comparisons | MySQL · CTEs · Window functions |
 | **[Online Bookshelf](https://github.com/raghvendra-poojary/online-bookshelf)** | MERN application with Stripe payments; additional software-development experience | MongoDB · Express · React · Node.js |
 
