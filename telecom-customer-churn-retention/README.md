@@ -26,9 +26,9 @@ A telecom retention team needs to know which customers are leaving, which segmen
 
 ## Churn preview
 
-![Aggregate churn metrics, contract concentration and historical outreach threshold](assets/churn-overview.svg)
+![Power BI churn dashboard Summary page](Assets/dashboard_overview.webp)
 
-This preview summarizes selected results. The [Power BI notes](power-bi/README.md) describe the Summary page, Churn Reason tooltip and DAX measures.
+The Summary page shows 27.0% after rounding the 26.99% snapshot churn rate to one decimal place. The [Power BI notes](Power%20BI/README.md) describe the Summary page, Churn Reason tooltip and DAX measures.
 
 ## Key analytical findings
 
@@ -54,12 +54,28 @@ This preview summarizes selected results. The [Power BI notes](power-bi/README.m
 | The model flags 38.3% of holdout records at the selected threshold | Evaluate the threshold at the team's actual outreach capacity | Queue size, recall, and precision |
 | Cancellation reasons suggest service and competitor questions | Compare stated reasons with operational records | Verified reasons and customer outcomes after intervention |
 
+## Project structure
+
+| Folder | What you’ll find |
+| --- | --- |
+| [Assets](Assets) | Cropped Power BI Summary dashboard screenshot |
+| [Data](Data) | Input files and placement instructions |
+| [Docs](Docs) | Business requirements and findings |
+| [Power BI](Power%20BI) | Report pages, transformations, and measures |
+| [Python](Python) | Churn analysis and model evaluation notebook |
+| [SQL](SQL) | Staging checks and production load scripts |
+
 ## How to inspect and reproduce
 
-- [SQL scripts](sql) cover distinct values, null profiling and the production load. Create the `db_Churn` database, import the authorized source CSV into `dbo.stg_Churn`, then run the numbered scripts. The final script creates a new table and requires `dbo.prod_Churn` to be absent.
-- [Power BI notes](power-bi/README.md) document the report pages, transformations and KPI logic.
-- [Jupyter notebook](notebooks/Telecom_Churn_Analysis.ipynb) contains the analysis and model evaluation. Install [dependencies](requirements.txt), place an authorized `prod_Churn.xlsx` (sheet `prod_Churn`) beside the notebook, then run all cells from that directory. The notebook writes the ranked CSV locally.
+- [SQL scripts](SQL) cover distinct values, null profiling and the production load. Create the `db_Churn` database, import the authorized source CSV into `dbo.stg_Churn`, then run the numbered scripts. The final script creates a new table and requires `dbo.prod_Churn` to be absent.
+- [Power BI notes](Power%20BI/README.md) document the report pages, transformations and KPI logic.
+- [Jupyter notebook](Python/Telecom_Churn_Analysis.ipynb) contains the analysis and model evaluation. Install [dependencies](requirements.txt), place an authorized `prod_Churn.xlsx` (sheet `prod_Churn`) beside the notebook, then run all cells from that directory. The notebook writes the ranked CSV locally.
 
 The public case study contains aggregate findings and analysis code. The customer CSV, production workbook, PBIX with embedded data and ranked output are for authorized local use.
 
 The model was evaluated on historical records. Joiners have no observed future outcomes in the supplied snapshot, so their scores and billing figures illustrate pilot sizing. No retention lift or loss avoided was measured.
+
+
+## Connect with me
+
+**Raghvendra Poojary** · [LinkedIn](https://www.linkedin.com/in/raghvendra-poojaryy/) · [GitHub](https://github.com/raghvendra-poojary) · [Email](mailto:raghu.poojary1102@gmail.com)

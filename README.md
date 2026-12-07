@@ -61,7 +61,7 @@ A portfolio case study connecting business requirements, SQL Server validation, 
 
 A portfolio case study connecting SQL Server ETL, Power BI churn reporting, Python model evaluation, and a proposed retention pilot.
 
-[![Telecom churn preview with customer counts, cancellation concentration and holdout performance](telecom-customer-churn-retention/assets/churn-overview.svg)](https://github.com/raghvendra-poojary/raghvendra-poojary/tree/main/telecom-customer-churn-retention)
+[![Telecom churn preview with customer counts, cancellation concentration and holdout performance](telecom-customer-churn-retention/Assets/dashboard_overview.webp)](https://github.com/raghvendra-poojary/raghvendra-poojary/tree/main/telecom-customer-churn-retention)
 
 | Analysis scope | Churn concentration | Outreach evaluation |
 | :--- | :--- | :--- |
